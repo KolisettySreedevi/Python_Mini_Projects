@@ -20,6 +20,21 @@ This is a simple and user-friendly **Alarm Clock application** developed using P
 
 ---
 
+# ⏰ Alarm Clock - Requirements
+
+**🛠️ Technologies Used**
+
+- Python 3.x
+- Tkinter – GUI Development
+- Datetime – Time Handling
+- Subprocess – System Command Execution
+- macOS afplay – Alarm Sound
+
+**📦 Dependencies**
+
+- No external packages required.
+- All modules are included in Python Standard Library.
+
 ## 🎯 **Purpose:-**
 
 This project was developed to improve Python programming skills and gain practical experience in GUI development, time-based functionality, and process handling.
