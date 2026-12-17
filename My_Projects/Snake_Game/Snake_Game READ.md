@@ -62,4 +62,4 @@ Snake Game is a classic arcade game developed using Python's Turtle Graphics mod
 
 ---
 
-⭐ If you like this project, don't forget to star the repository!
+If you like this project, don't forget to give a star to the repository!
