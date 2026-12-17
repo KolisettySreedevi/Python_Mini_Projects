@@ -46,3 +46,7 @@ This project was developed to improve Python programming skills and gain practic
 **Kolisetty Sreedevi**
 
 B.Tech – Computer Science and Engineering (AI & ML)
+
+
+
+If you like this project, don't forget to give a star to the repository!
