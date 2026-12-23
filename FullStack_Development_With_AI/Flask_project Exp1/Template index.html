@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Flask Experiment 1</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 80px;
+        }
+
+        input, button {
+            padding: 8px 12px;
+            font-size: 16px;
+        }
+
+        h2 {
+            color: #2c7a4b;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Flask Server with HTML Frontend</h1>
+
+    <form action="/greet" method="POST">
+        <input type="text" name="name" placeholder="Enter your name" required>
+        <button type="submit">Submit</button>
+    </form>
+
+    {% if message %}
+        <h2>{{ message }}</h2>
+    {% endif %}
+</body>
+
+</html>
